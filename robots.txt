@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://6b36dd5e2df1d763a52cc3cc--mon-portfolio-otf6diao.netlify.app/sitemap.xml
+Sitemap: https://mon-portfolio-otf6diao.netlify.app/sitemap.xml
