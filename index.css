@@ -764,11 +764,7 @@ html.js .hero-buttons.buttons-show {
     padding: 5px;
     border-radius: 24px;
 
-    background: linear-gradient(
-        135deg,
-        #00d4ff,
-        #7655ff
-    );
+    background: none;
 }
 
 .about-image img {
@@ -779,6 +775,7 @@ html.js .hero-buttons.buttons-show {
 
     object-fit: cover;
     object-position: center;
+    border: none;
 
     border-radius: 20px;
 }
